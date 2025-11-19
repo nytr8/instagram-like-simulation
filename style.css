@@ -1,0 +1,125 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+html,
+body {
+    height: 100%;
+    width: 100%;
+}
+
+main {
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.container {
+    width: 90%;
+    max-width: 400px;
+    /* good size for desktop */
+    height: auto;
+    background-color: rgba(154, 154, 154, 0.297);
+    display: flex;
+    align-items: center;
+    justify-content: start;
+    flex-direction: column;
+    border-radius: 20px;
+    padding: 20px;
+    gap: 20px;
+    box-shadow: 0px 5px 20px 5px rgba(0, 0, 0, 0.275);
+}
+
+.image {
+    width: 100%;
+    aspect-ratio: 1 / 1.2;
+    /* responsive height */
+    border-radius: 10px;
+    position: relative;
+    overflow: hidden;
+}
+
+img {
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 10px;
+}
+
+.logos {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+}
+
+i {
+    font-size: 30px;
+}
+
+span {
+    margin-right: 10px;
+    font-size: 1rem;
+}
+
+.inner-i {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.like {
+    height: 100px;
+    width: 100px;
+    position: absolute;
+    z-index: 3;
+    font-size: 80px;
+    left: 50%;
+    top: 50%;
+
+    transform: translate(-50%, -50%) scale(0) rotate(-60deg);
+    opacity: 0;
+    transition: all ease .2s;
+
+
+    color: transparent;
+    background: url("https://t3.ftcdn.net/jpg/03/41/32/38/360_F_341323809_iPCUliTOGf41jLepKLMWb6Gat0jHSgz1.jpg");
+    background-position: center;
+    background-clip: text;
+    -webkit-background-clip: text;
+
+}
+
+@media (max-width: 600px) {
+    .container {
+        padding: 15px;
+        gap: 15px;
+    }
+
+    i {
+        font-size: 26px;
+    }
+
+    span {
+        font-size: 0.9rem;
+    }
+
+    .like {
+        width: 80px;
+        height: 80px;
+        font-size: 60px;
+    }
+}
+
+@media (max-width: 900px) {
+    .container {
+        width: 80%;
+    }
+}
